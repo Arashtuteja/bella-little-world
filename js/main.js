@@ -184,10 +184,10 @@
   function writeName(flowerTop) {
     if (innerWidth > innerHeight) {
       const size = Math.min(innerWidth * .1, innerHeight * .2, 160);
-      FX.spell("Bella", innerWidth * .83, innerHeight * .34, size);
+      FX.spell("Dumbella", innerWidth * .83, innerHeight * .34, size);
     } else {
       const size = Math.min(innerWidth * .22, 120);
-      FX.spell("Bella", innerWidth / 2, flowerTop ? Math.max(size * .75 + 110, flowerTop - size * .4) : size * .75 + 50, size);
+      FX.spell("Dumbella", innerWidth / 2, flowerTop ? Math.max(size * .75 + 110, flowerTop - size * .4) : size * .75 + 50, size);
     }
   }
 

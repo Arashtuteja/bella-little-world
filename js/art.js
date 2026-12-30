@@ -174,7 +174,7 @@ const Art = (() => {
         <g class="sepals" fill="#8cc5a0" stroke="#5f9a7c" stroke-width="2.5"><path d="M0 24C-58 12-64-42-40-82C-34-42-14-20 0 24Z"/><path d="M0 24C58 12 64-42 40-82C34-42 14-20 0 24Z"/><path d="M0 26C-24 4-18-30 0-54C18-30 24 4 0 26Z"/></g>
         <g class="stamens"><circle r="34" fill="#ffe7a3"/>${stamens}</g>
       </g>
-      ${ribbon(-172, -212, -14, "Tu es spéciale")}
+      ${ribbon(-172, -212, -14, "Pour ton joli sourire")}
       ${ribbon(182, -196, 13, "Je t'aime")}
     `);
   }
